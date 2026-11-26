@@ -141,18 +141,22 @@ export function BiographyTimeline() {
                   }}
                   className="group relative grid grid-cols-1 items-start gap-3 pl-9 md:grid-cols-[11rem_1fr] md:gap-10 md:pl-0"
                 >
-                  <motion.span
+                  <span
                     aria-hidden="true"
-                    initial={prefersReduced ? {} : { scale: 0 }}
-                    whileInView={prefersReduced ? {} : { scale: 1 }}
-                    viewport={{ once: true, amount: 0.5 }}
-                    transition={{
-                      duration: 0.8,
-                      ease: [0.19, 1, 0.22, 1],
-                      delay: 0.15,
-                    }}
-                    className="animate-dot-pulse absolute left-[7px] top-[0.65rem] inline-block h-[15px] w-[15px] -translate-x-[7px] rounded-full border border-gold-300 bg-ink-900 md:left-[11px] md:top-[1rem]"
-                  />
+                    className="absolute left-0 top-[0.65rem] md:left-[4px] md:top-[1rem]"
+                  >
+                    <motion.span
+                      initial={prefersReduced ? {} : { scale: 0 }}
+                      whileInView={prefersReduced ? {} : { scale: 1 }}
+                      viewport={{ once: true, amount: 0.5 }}
+                      transition={{
+                        duration: 0.8,
+                        ease: [0.19, 1, 0.22, 1],
+                        delay: 0.15,
+                      }}
+                      className="animate-dot-pulse block h-[15px] w-[15px] rounded-full border border-gold-300 bg-ink-900"
+                    />
+                  </span>
                   <span className="font-display text-[1.25rem] leading-[1.15] text-gold-200 transition-colors duration-500 ease-quill group-hover:text-gold-100 md:pl-10 md:text-[1.45rem]">
                     {entry.year}
                   </span>
