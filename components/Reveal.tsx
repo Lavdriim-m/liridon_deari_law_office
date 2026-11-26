@@ -9,15 +9,15 @@ type Props = {
   y?: number;
   duration?: number;
   once?: boolean;
-  as?: "div" | "section" | "article" | "p" | "span" | "li" | "h1" | "h2" | "h3";
+  as?: "div" | "section" | "article" | "p" | "span" | "li" | "h1" | "h2" | "h3" | "figure";
   className?: string;
 };
 
 export function Reveal({
   children,
   delay = 0,
-  y = 24,
-  duration = 0.9,
+  y = 28,
+  duration = 1,
   once = true,
   as = "div",
   className,
@@ -25,20 +25,13 @@ export function Reveal({
   const prefersReduced = useReducedMotion();
 
   const variants: Variants = prefersReduced
-    ? {
-        hidden: { opacity: 1, y: 0 },
-        visible: { opacity: 1, y: 0 },
-      }
+    ? { hidden: { opacity: 1, y: 0 }, visible: { opacity: 1, y: 0 } }
     : {
         hidden: { opacity: 0, y },
         visible: {
           opacity: 1,
           y: 0,
-          transition: {
-            duration,
-            ease: [0.19, 1, 0.22, 1],
-            delay,
-          },
+          transition: { duration, ease: [0.19, 1, 0.22, 1], delay },
         },
       };
 

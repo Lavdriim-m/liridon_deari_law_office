@@ -2,53 +2,57 @@
 
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
+import { Reveal } from "./Reveal";
+import { GoldRule } from "./GoldRule";
 
 export function HomePhilosophy() {
   const t = useTranslations("home.philosophy");
   const prefersReduced = useReducedMotion();
 
   return (
-    <section className="relative border-t border-brass-300/25 bg-parchment-100/40 py-24 md:py-36">
-      <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 px-6 md:grid-cols-12 md:px-10">
-        <div className="md:col-span-3 md:col-start-2">
-          <motion.div
-            initial={prefersReduced ? {} : { opacity: 0, y: 12 }}
-            whileInView={prefersReduced ? {} : { opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0, margin: "0px 0px 9999px 0px" }}
-            transition={{ duration: 0.8, ease: [0.19, 1, 0.22, 1] }}
-            className="sticky top-32 flex items-center gap-4"
-          >
-            <span aria-hidden="true" className="block h-[1px] w-10 bg-brass-300" />
-            <span className="caps-sm text-brass-300">{t("eyebrow")}</span>
-          </motion.div>
-        </div>
+    <section
+      className="relative bg-bone-200 text-ink-900"
+      data-ground="bone"
+    >
+      <div className="relative mx-auto max-w-edition px-6 py-24 md:px-10 md:py-36">
+        <div className="grid grid-cols-1 gap-y-16 md:grid-cols-12 md:gap-x-10">
+          {/* Margin label */}
+          <aside className="md:col-span-3">
+            <p className="caps-sm text-gold-400">N° 02</p>
+            <GoldRule className="mt-3 w-16" duration={1.3} />
+            <p className="caps-sm mt-3 text-ink-900/60">{t("eyebrow")}</p>
+          </aside>
 
-        <div className="md:col-span-7">
-          <motion.h2
-            initial={prefersReduced ? {} : { opacity: 0, y: 24 }}
-            whileInView={prefersReduced ? {} : { opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0, margin: "0px 0px 9999px 0px" }}
-            transition={{ duration: 1.1, ease: [0.19, 1, 0.22, 1] }}
-            className="font-display text-[clamp(2.25rem,5vw,3.75rem)] leading-[1.08] text-ink-900"
-          >
-            <em className="italic text-ink-900">{t("title")}</em>
-          </motion.h2>
+          {/* Pull quote — breaks into the margin */}
+          <div className="md:col-span-9">
+            <Reveal as="h2" className="font-display text-[clamp(2.25rem,5.5vw,4.25rem)] leading-[1.08] tracking-[-0.015em] text-ink-900 text-balance">
+              <em className="italic">{t("title")}</em>
+            </Reveal>
 
-          <motion.p
-            initial={prefersReduced ? {} : { opacity: 0, y: 24 }}
-            whileInView={prefersReduced ? {} : { opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0, margin: "0px 0px 9999px 0px" }}
-            transition={{
-              duration: 1.1,
-              ease: [0.19, 1, 0.22, 1],
-              delay: 0.15,
-            }}
-            className="mt-10 max-w-[64ch] font-serif text-[1.1rem] leading-[1.75] text-ink-900/85"
-          >
-            {t("body")}
-          </motion.p>
+            <motion.div
+              initial={prefersReduced ? {} : { opacity: 0, y: 24 }}
+              whileInView={prefersReduced ? {} : { opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0, margin: "0px 0px 9999px 0px" }}
+              transition={{
+                duration: 1,
+                ease: [0.19, 1, 0.22, 1],
+                delay: 0.1,
+              }}
+              className="mt-12 grid grid-cols-1 gap-x-10 md:grid-cols-12"
+            >
+              <div className="md:col-span-1 md:flex md:justify-end">
+                <span className="font-display text-[2.5rem] leading-[1] text-gold-300">
+                  &sect;
+                </span>
+              </div>
+              <p className="md:col-span-10 max-w-[64ch] font-serif text-[1.08rem] leading-[1.8] text-ink-900/85 md:text-[1.15rem]">
+                {t("body")}
+              </p>
+            </motion.div>
+          </div>
         </div>
       </div>
+      <GoldRule className="mx-auto max-w-edition" soft />
     </section>
   );
 }

@@ -2,24 +2,24 @@
 
 ## Scope
 
-Mode: Operate (on the form) with Persuade framing (on the page). Audience: a visitor ready to reach out. Job: give them phone, email, address, hours, a form that works, and a map pin.
+The contact page. Mode: Persuade (Operate-adjacent — the form must work). Audience: a visitor ready to make contact. Job: provide three equal-stature paths — call, email, visit — and a message form that posts to Resend. Default locale: Albanian.
 
 ## Must preserve
 
-- The form posts to a server route and sends via Resend using env vars; failure states are explicit and honest; success state clearly confirms.
-- Contact details authoritative: phone +389 70 314 235, email liridon_deari@hotmail.com, address bul. Braka Gjinoski, Br. 75, lok. 24, Gostivar. Hours Mon–Fri 08:30–16:30, Saturday by appointment, Sunday closed.
-- Resend is the delivery mechanism; the user will supply `RESEND_API_KEY` and `CONTACT_INBOX` env vars post-scaffold.
+- Real phone (+389 70 314 235), real email (`liridon_deari@hotmail.com`), real address (`Bul. Vëllezërit Gjinoski, Nr. 75, lok. 24, Gostivar`), real office hours (Mon–Fri 08:30–16:30, Saturday by appointment).
+- Honeypot `website` field, server-side Zod validation, honest error state.
+- Keyboard operation, visible focus, correct labels.
 
 ## Direction contract
 
-**THESIS:** A contact page designed as the inside flap of a letterhead folder — the office's plate of information on the left, a plainly-drawn letter form on the right. Refuses the busy "request a free consultation!!!" category default and the opposite "minimal form in a white void" default.
+**THESIS:** The back-cover colophon of the publication. The page refuses the default contact pattern — map embed, three generic icons, blue submit button — and commits to a typographic colophon: the office's apparatus laid out as a publication's legal/contact block, with the form set like reader correspondence.
 
-**OWN-WORLD:** Inherits home. Two columns on desktop: left column is a typeset information card (name of office, address, phone, email, hours) laid out as a real stationery plate with small-caps labels in gold and value text in body serif. Right column is a form set in body serif with hairline-thin gold field rules (not boxes), labels above, no placeholder-text trickery.
+**OWN-WORLD:** Ink ground on the colophon block; bone on the form section (the message is the reader writing back). Prata for the page heading; Literata for body; Archivo caps for field labels, which float above the inputs; gold rules replace borders — inputs are a single 1px gold rule along the bottom, not a box. Submit button is a solid ink pill with bone type and a gold rule across its underside. Honeypot stays off-screen.
 
-**STORY:** The visitor sees every way to make contact at once, chooses: tap the phone number on mobile, write a message in the form, or save the address for a walk-in.
+**STORY:** The visitor sees three equal-width blocks — telephone, email, visit — set as a colophon on ink. Scrolling flips the ground to bone; the form opens. They type, hit send, and either get a single calm confirmation (same typographic register, no modal) or an honest error block pointing them to the direct email.
 
-**FIRST VIEWPORT:** Page title "Kontakti" in display serif at top. Below: the two columns appear immediately, information card at left visible in full, form visible from name field through the subject field.
+**FIRST VIEWPORT:** Desktop (1440). Ink ground. Masthead chrome. Col-2-5: Archivo caps "N° 05 — KONTAKTI"; "Na shkruani." in Prata at `clamp(3rem, 6vw, 5.25rem)`; 44ch lede in Literata. Col-7-11: three-row colophon block (telephone / email / adresa) each row with Archivo caps label, Prata value, gold hairline between rows. Scroll to bone for the form.
 
-**FORM:** Same world. seed: none (pinned).
+**FORM:** modern-editorial, inherited from the home-pinned world. seed: none (pinned).
 
 **FINISH:** unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.

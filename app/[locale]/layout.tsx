@@ -1,30 +1,29 @@
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
-import { Instrument_Serif, EB_Garamond, Inter } from "next/font/google";
+import { Prata, Literata, Manrope } from "next/font/google";
 import { routing, type Locale } from "@/lib/i18n/routing";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
-const display = Instrument_Serif({
-  subsets: ["latin", "latin-ext"],
+const display = Prata({
+  subsets: ["latin", "cyrillic"],
   weight: ["400"],
-  style: ["normal", "italic"],
   variable: "--font-display",
   display: "swap",
 });
 
-const serif = EB_Garamond({
+const serif = Literata({
   subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--font-serif",
   display: "swap",
 });
 
-const sans = Inter({
-  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
-  weight: ["400", "500", "600"],
+const sans = Manrope({
+  subsets: ["latin", "latin-ext", "cyrillic"],
+  weight: ["300", "400", "500", "600", "700"],
   variable: "--font-sans",
   display: "swap",
 });

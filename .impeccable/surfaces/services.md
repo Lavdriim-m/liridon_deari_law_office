@@ -2,23 +2,24 @@
 
 ## Scope
 
-Mode: Persuade (secondary). Audience: a visitor already past the home page who wants to know whether their specific problem is one this firm handles. Job: read the practice areas quickly, recognize their own situation in one of them, and move to contact.
+The practice-areas spread. Mode: Persuade (Read-adjacent). Audience: a visitor who has already decided the lawyer is credible and now wants to know whether their specific matter fits. Job: let the visitor recognize their situation in the list within two scrolls. Default locale: Albanian.
 
 ## Must preserve
 
-- Inherits the home page's visual world verbatim.
-- Practice-area copy is generic/placeholder at launch; the architecture must accept pruning or renaming of areas without layout rework.
+- Seven practice areas as the canonical list; copy editable post-launch.
+- Trilingual parity; roman numerals I–VII readable in all three locales.
+- One-click path back to Contact from the end of the list.
 
 ## Direction contract
 
-**THESIS:** A practice-areas page that reads like the table of contents of a leather-bound professional-services directory, not a grid of lavender icon tiles. Owns editorial density over brochure-ware.
+**THESIS:** A table of contents for a working practice, not a feature grid. It refuses the icon-topped card grid that every category landing ships, and refuses the opposite — a single dense wall of text. Each area is given the space of one magazine recto: a large Roman numeral at the left margin, the title in Prata, the body in Literata, and a gold rule between each pair.
 
-**OWN-WORLD:** Inherits the home world. On this surface the parchment ground carries numbered sections set in roman small caps, each area opened by a dropped capital in Instrument Serif at display scale; a thin gold rule separates each. No icons. No cards with drop shadows. Section numbers in gold roman numerals.
+**OWN-WORLD:** Bone ground (`#ECE6D5`) throughout — this is the publication's reading section. Ink type (`#0B1022`). Gold numerals and rules (`#C8A15B`). Prata for titles at `clamp(1.75rem, 3.2vw, 2.65rem)`, italic reserved for emphasis. Literata for body at 1.1rem / 1.75 leading, measure 60–68ch. Archivo caps for the section heading only. No boxes, no icons. Hairline between entries; a small `§` mark in gold where paragraphs break inside a body.
 
-**STORY:** The visitor scans down a numbered list of areas, recognizes their situation in one of them, reads the short description, scrolls on to the contact prompt at the end of the list.
+**STORY:** The visitor opens the index of what the office does. The page's density tells them the practice is real and worked; the typographic calm tells them it is a serious practice, not a lead-gen funnel. By entry three they have located themselves; by the end they know how to reach him.
 
-**FIRST VIEWPORT:** A page title in display serif ("Shërbimet"), a one-sentence frame below in body serif, then the first practice area opening — its roman numeral, its headline in display serif, two sentences of body copy. The next area's roman numeral is just visible at the fold.
+**FIRST VIEWPORT:** Desktop (1440). Bone ground. Top masthead (same chrome as home). Section heading col-2-11: small Archivo caps "FUSHAT E PUNËS", gold rule under, then "Shërbimet" in Prata at `clamp(3rem, 6vw, 5.25rem)`. Below, a 48ch intro paragraph in Literata italic, offset right (col-7-11). Scrolling begins on entry I: col-1-3 numeral "I." in Prata at ~7rem gold; col-4-11 title + body stack. Gold hairline between entries. Mobile (390): numeral drops above title at 3.25rem; measure reflows.
 
-**FORM:** Same as home — classical-luxe editorial. seed: none (pinned).
+**FORM:** modern-editorial, inherited from the home-pinned world. seed: none (pinned).
 
 **FINISH:** unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.

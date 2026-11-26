@@ -111,24 +111,24 @@ function renderHtml(a: RenderArgs): string {
 
   return `<!doctype html>
 <html>
-<body style="font-family: Georgia, 'Times New Roman', serif; background:#F5EFE1; color:#14110E; margin:0; padding:24px;">
-  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:640px;margin:0 auto;background:#FBF7EC;border:1px solid #D1B570;">
+<body style="font-family: Georgia, 'Times New Roman', serif; background:#0B1022; color:#ECE6D5; margin:0; padding:24px;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:640px;margin:0 auto;background:#121732;border-top:1px solid #C8A15B;border-bottom:1px solid #C8A15B;">
     <tr>
-      <td style="padding:28px 32px;border-bottom:1px solid rgba(182,137,74,0.5);">
-        <div style="font-family: Georgia, 'Times New Roman', serif; text-transform:uppercase; letter-spacing:0.22em; font-size:11px; color:#B6894A;">Zyra e Avokatisë Liridon Deari</div>
-        <div style="font-family: Georgia, serif; font-size:22px; margin-top:6px;">New message via liridondeari.com</div>
+      <td style="padding:30px 36px;border-bottom:1px solid rgba(200,161,91,0.35);">
+        <div style="font-family: Georgia, 'Times New Roman', serif; text-transform:uppercase; letter-spacing:0.26em; font-size:11px; color:#C8A15B;">Zyra e Avokatisë Liridon Deari</div>
+        <div style="font-family: Georgia, serif; font-size:24px; margin-top:8px; color:#ECE6D5;">Mesazh i ri · liridondeari.com</div>
       </td>
     </tr>
     <tr>
-      <td style="padding:28px 32px;">
-        <div style="font-size:15px;line-height:1.7;">
-          <strong>Nga:</strong> ${escape(a.name)} &lt;${escape(a.email)}&gt;<br/>
-          ${a.phone ? `<strong>Telefoni:</strong> ${escape(a.phone)}<br/>` : ""}
-          <strong>Gjuha:</strong> ${escape(a.locale)}<br/>
-          <strong>Tema:</strong> ${escape(a.subject)}
+      <td style="padding:28px 36px; color:#ECE6D5;">
+        <div style="font-size:15px;line-height:1.75;">
+          <strong style="color:#C8A15B;">Nga:</strong> ${escape(a.name)} &lt;${escape(a.email)}&gt;<br/>
+          ${a.phone ? `<strong style="color:#C8A15B;">Telefoni:</strong> ${escape(a.phone)}<br/>` : ""}
+          <strong style="color:#C8A15B;">Gjuha:</strong> ${escape(a.locale)}<br/>
+          <strong style="color:#C8A15B;">Tema:</strong> ${escape(a.subject)}
         </div>
-        <hr style="border:none;border-top:1px solid rgba(182,137,74,0.4);margin:20px 0;"/>
-        <div style="font-size:15px;line-height:1.75;white-space:pre-wrap;">${messageHtml}</div>
+        <hr style="border:none;border-top:1px solid rgba(200,161,91,0.3);margin:22px 0;"/>
+        <div style="font-size:15px;line-height:1.8;white-space:pre-wrap;color:rgba(236,230,213,0.92);">${messageHtml}</div>
       </td>
     </tr>
   </table>

@@ -3,54 +3,47 @@
 import { motion, useReducedMotion } from "motion/react";
 
 type Props = {
-  width?: string | number;
   className?: string;
+  origin?: "left" | "center" | "right";
   delay?: number;
   duration?: number;
-  animated?: boolean;
-  origin?: "left" | "center";
+  soft?: boolean;
+  orientation?: "horizontal" | "vertical";
 };
 
 export function GoldRule({
-  width = "100%",
-  className,
-  delay = 0,
-  duration = 1.4,
-  animated = true,
+  className = "",
   origin = "left",
+  delay = 0,
+  duration = 1.1,
+  soft = false,
+  orientation = "horizontal",
 }: Props) {
   const prefersReduced = useReducedMotion();
+  const color = soft ? "rgba(200, 161, 91, 0.4)" : "var(--gold)";
+  const vertical = orientation === "vertical";
 
-  const style = typeof width === "number" ? { width: `${width}px` } : { width };
-
-  if (!animated || prefersReduced) {
-    return (
-      <span
-        aria-hidden="true"
-        className={className}
-        style={{
-          ...style,
-          display: "inline-block",
-          height: 1,
-          background: "var(--brass)",
-        }}
-      />
-    );
-  }
+  const origins = vertical
+    ? origin === "left"
+      ? "top center"
+      : "center"
+    : origin === "left"
+      ? "left center"
+      : origin === "right"
+        ? "right center"
+        : "center";
 
   return (
     <motion.span
       aria-hidden="true"
-      className={className}
-      style={{
-        ...style,
-        display: "inline-block",
-        height: 1,
-        background: "var(--brass)",
-        transformOrigin: origin === "left" ? "left center" : "center",
-      }}
-      initial={{ scaleX: 0 }}
-      whileInView={{ scaleX: 1 }}
+      className={`block ${className}`}
+      style={
+        vertical
+          ? { width: 1, background: color, transformOrigin: origins }
+          : { height: 1, background: color, transformOrigin: origins }
+      }
+      initial={prefersReduced ? {} : vertical ? { scaleY: 0 } : { scaleX: 0 }}
+      whileInView={prefersReduced ? {} : vertical ? { scaleY: 1 } : { scaleX: 1 }}
       viewport={{ once: true, amount: 0, margin: "0px 0px 9999px 0px" }}
       transition={{ duration, ease: [0.19, 1, 0.22, 1], delay }}
     />

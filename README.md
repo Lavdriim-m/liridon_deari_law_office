@@ -63,11 +63,14 @@ vercel --prod
 
 Set the four environment variables in **Project → Settings → Environment Variables** in Vercel. Point the `liridondeari.com` DNS record at Vercel (A / CNAME as Vercel instructs).
 
-## Design system
+## Design system — modern-editorial
 
-- **Palette**: parchment ivory ground (`#F5EFE1`), deep navy ink (`#141E3C`), antique gold (`#B6894A`), warm oak-black (`#14110E`). Tailwind color tokens in `tailwind.config.ts`.
-- **Type**: display — Instrument Serif; body — EB Garamond (Latin + Cyrillic subsets); UI labels — Inter (small caps).
-- **Motion**: Framer Motion with `[0.19, 1, 0.22, 1]` quill ease; entrance reveals respect `prefers-reduced-motion`.
+The site reads as an independent quarterly: deep-ink hero and closing spreads, warm bone interior reading sections, antique gold as the one accent, oversized serif display, and asymmetric 12-column layouts.
+
+- **Palette**: deep navy ink (`#0B1022`) default ground; warm bone (`#ECE6D5`) interior sections; antique gold (`#C8A15B`) as hairlines, numerals, and section marks. Tokens in `tailwind.config.ts`.
+- **Type**: display — Prata (high-contrast art-deco serif, Latin + Cyrillic); body — Literata (variable, Latin + Cyrillic); UI labels — Manrope (small caps, wide tracking).
+- **Motion**: Motion library with `[0.19, 1, 0.22, 1]` quill ease; hero name has a word-by-word fade-up, gold rules draw in on scroll, biography timeline's gold column fills via `useScroll`. All entrances respect `prefers-reduced-motion`.
+- **Grid**: max-width 1440px, 12-column desktop with 24px gutters.
 
 See `.impeccable/surfaces/*.md` for the direction contract and per-page briefs.
 

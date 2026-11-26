@@ -9,33 +9,27 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Parchment / ground tones
-        parchment: {
-          50: "#FBF7EC",
-          100: "#F5EFE1",
-          200: "#EDE4CF",
-          300: "#E0D4B6",
+        bone: {
+          50: "#F7F3E7",
+          100: "#F1EDDE",
+          200: "#ECE6D5",
+          300: "#DDD4BE",
+          400: "#C6BBA1",
         },
-        // Deep navy (from logo shield)
         ink: {
-          950: "#0C132A",
-          900: "#141E3C",
-          800: "#1D2A52",
-          700: "#2A3966",
+          950: "#06091B",
+          900: "#0B1022",
+          800: "#121732",
+          700: "#1A2042",
+          600: "#2B3360",
         },
-        // Antique gold (from logo)
-        brass: {
-          50: "#F3E9CE",
-          100: "#E4D29A",
-          200: "#D1B570",
-          300: "#B6894A",
-          400: "#956E35",
-          500: "#73521F",
-        },
-        // Warm black
-        oak: {
-          900: "#14110E",
-          800: "#1F1B16",
+        gold: {
+          50: "#F4E8CC",
+          100: "#E6CF95",
+          200: "#D3B06D",
+          300: "#C8A15B",
+          400: "#A98444",
+          500: "#7F5F2E",
         },
       },
       fontFamily: {
@@ -44,11 +38,18 @@ const config: Config = {
         sans: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       letterSpacing: {
-        caps: "0.18em",
-        wider: "0.14em",
+        caps: "0.2em",
+        capsWide: "0.28em",
       },
       transitionTimingFunction: {
         quill: "cubic-bezier(0.19, 1, 0.22, 1)",
+        unquill: "cubic-bezier(0.32, 0, 0.67, 0)",
+      },
+      maxWidth: {
+        edition: "1440px",
+      },
+      screens: {
+        xs: "480px",
       },
     },
   },
