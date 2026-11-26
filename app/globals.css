@@ -306,4 +306,104 @@
   .fv-display {
     font-variation-settings: "opsz" 36;
   }
+
+  /* Ambient slow drift for decorative background glows */
+  @keyframes ambient-drift {
+    0% {
+      transform: translate3d(0, 0, 0) scale(1);
+      opacity: 0.55;
+    }
+    50% {
+      transform: translate3d(2%, -1.5%, 0) scale(1.08);
+      opacity: 0.8;
+    }
+    100% {
+      transform: translate3d(0, 0, 0) scale(1);
+      opacity: 0.55;
+    }
+  }
+  .animate-ambient-drift {
+    animation: ambient-drift 18s ease-in-out infinite;
+  }
+
+  /* Slow breathing — opacity + micro-scale */
+  @keyframes breathe {
+    0%, 100% { opacity: 0.7; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.02); }
+  }
+  .animate-breathe {
+    animation: breathe 6s ease-in-out infinite;
+  }
+
+  /* Shimmer sweep along a gold rule */
+  @keyframes rule-shimmer {
+    0% { transform: translateX(-100%); opacity: 0; }
+    20% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { transform: translateX(100%); opacity: 0; }
+  }
+  .animate-rule-shimmer {
+    animation: rule-shimmer 3.2s cubic-bezier(0.19, 1, 0.22, 1) 2.2s infinite;
+  }
+
+  /* Row-card hover for list items on ink or bone — subtle lift + gold accent */
+  .row-card {
+    position: relative;
+    transition:
+      background-color 500ms cubic-bezier(0.19, 1, 0.22, 1),
+      transform 500ms cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .row-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -1px;
+    height: 1px;
+    width: 0;
+    background: var(--gold);
+    transition: width 650ms cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .row-card:hover::before,
+  .row-card:focus-within::before {
+    width: 100%;
+  }
+  [data-ground="bone"] .row-card:hover,
+  [data-ground="bone"] .row-card:focus-within {
+    background-color: rgba(200, 161, 91, 0.04);
+  }
+  [data-ground="ink"] .row-card:hover,
+  [data-ground="ink"] .row-card:focus-within {
+    background-color: rgba(200, 161, 91, 0.04);
+  }
+
+  /* Gentle lift for cards */
+  .card-lift {
+    transition: transform 600ms cubic-bezier(0.19, 1, 0.22, 1);
+  }
+  .card-lift:hover,
+  .card-lift:focus-within {
+    transform: translateY(-3px);
+  }
+
+  /* Pulse on a decorative dot */
+  @keyframes dot-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(200, 161, 91, 0.45); }
+    50% { box-shadow: 0 0 0 7px rgba(200, 161, 91, 0); }
+  }
+  .animate-dot-pulse {
+    animation: dot-pulse 2.6s cubic-bezier(0.19, 1, 0.22, 1) infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-ambient-drift,
+    .animate-breathe,
+    .animate-rule-shimmer,
+    .animate-dot-pulse {
+      animation: none;
+    }
+    .row-card,
+    .card-lift {
+      transition: none;
+    }
+  }
 }

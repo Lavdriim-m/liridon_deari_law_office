@@ -27,10 +27,11 @@ export function Reveal({
   const variants: Variants = prefersReduced
     ? { hidden: { opacity: 1, y: 0 }, visible: { opacity: 1, y: 0 } }
     : {
-        hidden: { opacity: 0, y },
+        hidden: { opacity: 0, y, filter: "blur(4px)" },
         visible: {
           opacity: 1,
           y: 0,
+          filter: "blur(0px)",
           transition: { duration, ease: [0.19, 1, 0.22, 1], delay },
         },
       };

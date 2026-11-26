@@ -52,6 +52,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       className={`${display.variable} ${serif.variable} ${sans.variable}`}
+      suppressHydrationWarning
     >
       <body>
         <NextIntlClientProvider messages={messages}>

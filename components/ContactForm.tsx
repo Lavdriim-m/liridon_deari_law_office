@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { motion, useReducedMotion } from "motion/react";
 import { GoldRule } from "./GoldRule";
@@ -105,16 +105,18 @@ export function ContactForm() {
               </motion.div>
             ) : (
               <motion.form
-                initial={prefersReduced ? {} : { opacity: 0, y: 20 }}
-                whileInView={
-                  prefersReduced ? {} : { opacity: 1, y: 0 }
-                }
-                viewport={{
-                  once: true,
-                  amount: 0,
-                  margin: "0px 0px 9999px 0px",
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.1 }}
+                variants={{
+                  hidden: {},
+                  visible: {
+                    transition: {
+                      staggerChildren: prefersReduced ? 0 : 0.07,
+                      delayChildren: prefersReduced ? 0 : 0.05,
+                    },
+                  },
                 }}
-                transition={{ duration: 1, ease: [0.19, 1, 0.22, 1] }}
                 onSubmit={onSubmit}
                 noValidate
                 className="relative"
@@ -142,39 +144,47 @@ export function ContactForm() {
                 </div>
 
                 <div className="grid grid-cols-1 gap-x-10 gap-y-10 md:grid-cols-2">
-                  <Field
-                    id="name"
-                    name="name"
-                    label={t("nameLabel")}
-                    autoComplete="name"
-                    error={fieldErrors.name}
-                    required
-                  />
-                  <Field
-                    id="email"
-                    name="email"
-                    type="email"
-                    label={t("emailLabel")}
-                    autoComplete="email"
-                    error={fieldErrors.email}
-                    required
-                  />
-                  <Field
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    label={t("phoneLabel")}
-                    autoComplete="tel"
-                  />
-                  <Field
-                    id="subject"
-                    name="subject"
-                    label={t("subjectLabel")}
-                    error={fieldErrors.subject}
-                    required
-                  />
+                  <FieldItem prefersReduced={prefersReduced}>
+                    <Field
+                      id="name"
+                      name="name"
+                      label={t("nameLabel")}
+                      autoComplete="name"
+                      error={fieldErrors.name}
+                      required
+                    />
+                  </FieldItem>
+                  <FieldItem prefersReduced={prefersReduced}>
+                    <Field
+                      id="email"
+                      name="email"
+                      type="email"
+                      label={t("emailLabel")}
+                      autoComplete="email"
+                      error={fieldErrors.email}
+                      required
+                    />
+                  </FieldItem>
+                  <FieldItem prefersReduced={prefersReduced}>
+                    <Field
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      label={t("phoneLabel")}
+                      autoComplete="tel"
+                    />
+                  </FieldItem>
+                  <FieldItem prefersReduced={prefersReduced}>
+                    <Field
+                      id="subject"
+                      name="subject"
+                      label={t("subjectLabel")}
+                      error={fieldErrors.subject}
+                      required
+                    />
+                  </FieldItem>
                 </div>
-                <div className="mt-10">
+                <FieldItem prefersReduced={prefersReduced} className="mt-10 block">
                   <Field
                     id="message"
                     name="message"
@@ -183,9 +193,22 @@ export function ContactForm() {
                     error={fieldErrors.message}
                     required
                   />
-                </div>
+                </FieldItem>
 
-                <label className="mt-10 flex cursor-pointer items-start gap-3 font-serif text-[0.95rem] leading-[1.55] text-ink-900/80">
+                <motion.label
+                  variants={{
+                    hidden: prefersReduced
+                      ? { opacity: 1, y: 0 }
+                      : { opacity: 0, y: 14, filter: "blur(3px)" },
+                    visible: {
+                      opacity: 1,
+                      y: 0,
+                      filter: "blur(0px)",
+                      transition: { duration: 0.9, ease: [0.19, 1, 0.22, 1] },
+                    },
+                  }}
+                  className="mt-10 flex cursor-pointer items-start gap-3 font-serif text-[0.95rem] leading-[1.55] text-ink-900/80"
+                >
                   <input
                     type="checkbox"
                     checked={consent}
@@ -194,9 +217,22 @@ export function ContactForm() {
                     required
                   />
                   <span>{t("consent")}</span>
-                </label>
+                </motion.label>
 
-                <div className="mt-12 flex flex-col items-start gap-6 md:flex-row md:items-center md:gap-10">
+                <motion.div
+                  variants={{
+                    hidden: prefersReduced
+                      ? { opacity: 1, y: 0 }
+                      : { opacity: 0, y: 16, filter: "blur(4px)" },
+                    visible: {
+                      opacity: 1,
+                      y: 0,
+                      filter: "blur(0px)",
+                      transition: { duration: 1, ease: [0.19, 1, 0.22, 1] },
+                    },
+                  }}
+                  className="mt-12 flex flex-col items-start gap-6 md:flex-row md:items-center md:gap-10"
+                >
                   <button
                     type="submit"
                     disabled={status === "submitting" || !consent}
@@ -207,7 +243,7 @@ export function ContactForm() {
                     </span>
                     <span
                       aria-hidden="true"
-                      className="inline-block transition-transform duration-500 ease-quill group-hover:translate-x-1"
+                      className="inline-block transition-transform duration-500 ease-quill group-hover:translate-x-1.5"
                     >
                       →
                     </span>
@@ -225,13 +261,42 @@ export function ContactForm() {
                       <span>{t("errorBody")}</span>
                     </div>
                   )}
-                </div>
+                </motion.div>
               </motion.form>
             )}
           </div>
         </div>
       </div>
     </section>
+  );
+}
+
+function FieldItem({
+  children,
+  prefersReduced,
+  className,
+}: {
+  children: ReactNode;
+  prefersReduced: boolean | null;
+  className?: string;
+}) {
+  return (
+    <motion.div
+      variants={{
+        hidden: prefersReduced
+          ? { opacity: 1, y: 0 }
+          : { opacity: 0, y: 18, filter: "blur(4px)" },
+        visible: {
+          opacity: 1,
+          y: 0,
+          filter: "blur(0px)",
+          transition: { duration: 0.9, ease: [0.19, 1, 0.22, 1] },
+        },
+      }}
+      className={className}
+    >
+      {children}
+    </motion.div>
   );
 }
 
@@ -257,38 +322,45 @@ function Field({
   error,
 }: FieldProps) {
   const shared =
-    "block w-full border-0 border-b border-ink-900/25 bg-transparent px-0 py-3 font-serif text-[1.05rem] leading-[1.6] text-ink-900 placeholder-transparent transition-colors duration-500 ease-quill focus:border-gold-300 focus:outline-none";
+    "peer block w-full border-0 border-b border-ink-900/25 bg-transparent px-0 py-3 font-serif text-[1.05rem] leading-[1.6] text-ink-900 placeholder-transparent transition-colors duration-500 ease-quill focus:outline-none";
 
   return (
     <div className="group relative pt-6">
       <label
         htmlFor={id}
-        className="caps-sm absolute left-0 top-0 block text-ink-900/60 transition-colors duration-500 ease-quill group-focus-within:text-gold-400"
+        className="caps-sm absolute left-0 top-0 block text-ink-900/60 transition-all duration-500 ease-quill group-focus-within:-translate-y-0.5 group-focus-within:text-gold-400"
       >
         {label}
         {required && <span aria-hidden="true" className="ml-1 text-gold-400">*</span>}
       </label>
-      {multiline ? (
-        <textarea
-          id={id}
-          name={name}
-          rows={6}
-          autoComplete={autoComplete}
-          aria-invalid={Boolean(error)}
-          aria-describedby={error ? `${id}-error` : undefined}
-          className={`${shared} resize-none`}
+      <div className="relative">
+        {multiline ? (
+          <textarea
+            id={id}
+            name={name}
+            rows={6}
+            autoComplete={autoComplete}
+            aria-invalid={Boolean(error)}
+            aria-describedby={error ? `${id}-error` : undefined}
+            className={`${shared} resize-none`}
+          />
+        ) : (
+          <input
+            id={id}
+            name={name}
+            type={type}
+            autoComplete={autoComplete}
+            aria-invalid={Boolean(error)}
+            aria-describedby={error ? `${id}-error` : undefined}
+            className={shared}
+          />
+        )}
+        {/* Gold underline that draws in on focus */}
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-px origin-left scale-x-0 bg-gold-300 transition-transform duration-500 ease-quill peer-focus:scale-x-100"
         />
-      ) : (
-        <input
-          id={id}
-          name={name}
-          type={type}
-          autoComplete={autoComplete}
-          aria-invalid={Boolean(error)}
-          aria-describedby={error ? `${id}-error` : undefined}
-          className={shared}
-        />
-      )}
+      </div>
       {error && (
         <p
           id={`${id}-error`}

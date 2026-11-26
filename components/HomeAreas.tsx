@@ -5,6 +5,8 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/lib/i18n/routing";
 import { GoldRule } from "./GoldRule";
 import { Reveal } from "./Reveal";
+import { ScrollReveal } from "./ScrollReveal";
+import { ScrollParallax } from "./ScrollParallax";
 
 type Area = { number: string; title: string; body: string };
 
@@ -23,11 +25,13 @@ export function HomeAreas() {
       <div className="relative mx-auto max-w-edition px-6 py-24 md:px-10 md:py-32">
         <div className="grid grid-cols-1 gap-y-14 md:grid-cols-12 md:gap-x-10">
           {/* Margin label */}
-          <aside className="md:col-span-3">
-            <p className="caps-sm text-gold-400">N° 03</p>
-            <GoldRule className="mt-3 w-16" duration={1.3} />
-            <p className="caps-sm mt-3 text-ink-900/60">{t("eyebrow")}</p>
-          </aside>
+          <ScrollParallax as="aside" offset={32} className="md:col-span-3">
+            <ScrollReveal direction="right" distance={20} duration={0.9}>
+              <p className="caps-sm text-gold-400">N° 03</p>
+              <GoldRule className="mt-3 w-16" duration={1.3} />
+              <p className="caps-sm mt-3 text-ink-900/60">{t("eyebrow")}</p>
+            </ScrollReveal>
+          </ScrollParallax>
 
           {/* Right block */}
           <div className="md:col-span-9">
@@ -49,25 +53,34 @@ export function HomeAreas() {
               {areas.map((area, i) => (
                 <motion.li
                   key={area.number}
-                  initial={prefersReduced ? {} : { opacity: 0, y: 24 }}
-                  whileInView={prefersReduced ? {} : { opacity: 1, y: 0 }}
-                  viewport={{
-                    once: true,
-                    amount: 0,
-                    margin: "0px 0px 9999px 0px",
-                  }}
+                  initial={
+                    prefersReduced
+                      ? {}
+                      : {
+                          opacity: 0,
+                          y: 28,
+                          filter: "blur(5px)",
+                          x: i % 2 === 0 ? -12 : 12,
+                        }
+                  }
+                  whileInView={
+                    prefersReduced
+                      ? {}
+                      : { opacity: 1, y: 0, x: 0, filter: "blur(0px)" }
+                  }
+                  viewport={{ once: true, amount: 0.2 }}
                   transition={{
-                    duration: 0.9,
+                    duration: 0.95,
                     ease: [0.19, 1, 0.22, 1],
-                    delay: Math.min(i * 0.05, 0.3),
+                    delay: Math.min(i * 0.07, 0.35),
                   }}
-                  className="group relative grid grid-cols-[3rem_1fr] items-baseline gap-5 border-t border-ink-900/15 py-8 md:grid-cols-[3.5rem_1fr] md:gap-7 md:py-10"
+                  className="row-card group relative grid grid-cols-[3rem_1fr] items-baseline gap-5 border-t border-ink-900/15 py-8 md:grid-cols-[3.5rem_1fr] md:gap-7 md:py-10"
                 >
-                  <span className="roman-numeral text-[1.5rem] md:text-[1.9rem]">
+                  <span className="roman-numeral text-[1.5rem] transition-colors duration-500 ease-quill group-hover:text-gold-400 md:text-[1.9rem]">
                     {area.number}.
                   </span>
                   <div>
-                    <h3 className="font-display text-[1.25rem] leading-[1.2] text-ink-900 md:text-[1.45rem]">
+                    <h3 className="font-display text-[1.25rem] leading-[1.2] text-ink-900 transition-transform duration-500 ease-quill group-hover:translate-x-1 md:text-[1.45rem]">
                       {area.title}
                     </h3>
                     <p className="mt-2.5 font-serif text-[0.98rem] leading-[1.65] text-ink-900/75">
@@ -83,12 +96,12 @@ export function HomeAreas() {
             <div className="mt-14">
               <Link
                 href="/services"
-                className="caps-lg link-draw inline-flex items-center gap-3 text-ink-900"
+                className="group caps-lg link-draw inline-flex items-center gap-3 text-ink-900"
               >
                 <span>{t("seeAll")}</span>
                 <span
                   aria-hidden="true"
-                  className="inline-block transition-transform duration-500 ease-quill group-hover:translate-x-1"
+                  className="inline-block transition-transform duration-500 ease-quill group-hover:translate-x-1.5"
                 >
                   →
                 </span>
