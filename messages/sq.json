@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "siteName": "Avokat Liridon Deari",
+    "officeLabel": "Zyra e Avokatisë",
+    "cityShort": "Gostivar"
+  },
+  "nav": {
+    "home": "Kryefaqja",
+    "services": "Shërbimet",
+    "about": "Zyra",
+    "biography": "Biografia",
+    "contact": "Kontakti",
+    "skipToContent": "Kalo te përmbajtja",
+    "openMenu": "Hap menynë",
+    "closeMenu": "Mbyll menynë",
+    "language": "Gjuha"
+  },
+  "home": {
+    "eyebrow": "Zyra e Avokatisë",
+    "name": "Liridon Deari",
+    "lede": "Përfaqësim juridik me diskrecion, saktësi, dhe vëmendje individuale — në Gostivar dhe në mbarë Republikën e Maqedonisë së Veriut.",
+    "cta": {
+      "services": "Shërbimet",
+      "contact": "Na kontaktoni"
+    },
+    "mark": {
+      "city": "Gostivar",
+      "estLabel": "Zyrë e pavarur"
+    },
+    "philosophy": {
+      "eyebrow": "Parim",
+      "title": "Një këshillë e saktë në kohën e duhur ia kursen klientit vite procedurash.",
+      "body": "Puna jonë fillon me dëgjimin — me kujdes, pa nxitim, pa parafabrikuar përgjigje. Vetëm pasi kuptojmë saktësisht gjendjen e klientit, hartojmë rrugën më të shkurtër dhe më të sigurt drejt zgjidhjes. Shpeshherë ajo rrugë është një marrëveshje e mirëhartuar; herë tjera është një ndjekje gjyqësore e matur. Asnjëherë nuk është një përgjigje e gatshme."
+    },
+    "areas": {
+      "eyebrow": "Fusha të punës",
+      "title": "Çështjet që trajtojmë",
+      "intro": "Lista më poshtë tregon fushat kryesore. Nëse çështja juaj nuk përshtatet qartë në asnjërën, kontaktoni gjithsesi — një bisedë fillestare është falas dhe pa detyrim.",
+      "seeAll": "Shiko të gjitha shërbimet"
+    },
+    "closing": {
+      "eyebrow": "Takim i parë",
+      "title": "Konsulta fillestare është një bisedë, jo një detyrim.",
+      "body": "Një thirrje ose një mesazh i shkurtër mjafton për të vendosur nëse rasti juaj do të përfitojë nga një përfaqësim profesional. Ne përgjigjemi personalisht, në gjuhën tuaj.",
+      "cta": "Shkruani ose telefononi"
+    }
+  },
+  "services": {
+    "eyebrow": "Fushat e punës",
+    "title": "Shërbimet",
+    "intro": "Një zyrë e vetme me vëmendje individuale ndaj çdo rasti. Më poshtë janë fushat kryesore në të cilat ofrojmë përfaqësim dhe këshillim; çdo rast punohet personalisht nga avokati, me diskrecion të plotë.",
+    "cta": {
+      "title": "Çështja juaj nuk duket në listë?",
+      "body": "Kontaktoni gjithsesi. Shpeshherë rasti gjendet në kryqëzimin e disa fushave, dhe një bisedë e shkurtër mjafton për të kuptuar hapin e parë.",
+      "button": "Dërgoni një mesazh"
+    },
+    "list": [
+      {
+        "number": "I",
+        "title": "Përfaqësim gjyqësor dhe administrativ",
+        "body": "Përfaqësim në të gjitha shkallët e gjyqësorit dhe para organeve administrative — nga parashtrimi i padisë deri te ekzekutimi i vendimit. Qasje e matur, dokumentim i plotë, komunikim i vazhdueshëm me klientin për çdo hap."
+      },
+      {
+        "number": "II",
+        "title": "E drejta civile dhe pronësore",
+        "body": "Kontratat, detyrimet, trashëgimia, pronësia e paluajtshme, çështjet e bashkëpronësisë dhe të kufijve. Hartim dhe shqyrtim i akteve kontraktuese, parandalim i mosmarrëveshjeve dhe përfaqësim kur ato shfaqen."
+      },
+      {
+        "number": "III",
+        "title": "E drejta familjare",
+        "body": "Çështje të ndarjes, kujdestarisë së fëmijëve, ushqimit, ndarjes së pasurisë dhe mbrojtjes nga dhuna në familje. Trajtim i mbyllur, i respektueshëm, pa dramatizim dhe me prioritet absolut interesin e fëmijës."
+      },
+      {
+        "number": "IV",
+        "title": "E drejta penale",
+        "body": "Mbrojtje në të gjitha fazat e procedurës penale — nga marrja në pyetje e parë deri te seancat në gjykatën e shkallës së dytë. Përgatitje e kujdesshme e dokumentacionit dhe e strategjisë së mbrojtjes."
+      },
+      {
+        "number": "V",
+        "title": "E drejta e punës",
+        "body": "Marrëdhënie pune, pushime nga puna, dëmshpërblime, kontestet me punëdhënësin dhe mbrojtje e të drejtave të punëtorit. Përfaqësim si para pleqësisë së arbitrazhit ashtu edhe para gjykatës kompetente."
+      },
+      {
+        "number": "VI",
+        "title": "E drejta tregtare dhe korporative",
+        "body": "Themelim i shoqërive tregtare, hartim i statutit, kontratat tregtare, likuidim dhe falimentim, dhe këshillim i përditshëm për bizneset e vogla dhe të mesme. Dokumentim i qartë dhe shmangie e rreziqeve të parashikueshme."
+      },
+      {
+        "number": "VII",
+        "title": "E drejta administrative dhe tatimore",
+        "body": "Procedura para organeve të administratës publike, ankimime kundër vendimeve administrative, çështje të lejeve dhe të licencave, si dhe kontestet tatimore. Një fushë ku dokumenti i hartuar me saktësi kursen muaj."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Zyra",
+    "title": "Një zyrë, një avokat, një klient në kohë.",
+    "intro": "Nuk jemi një firmë e madhe. Jemi një zyrë ku çdo rast trajtohet personalisht nga avokati që e merr përsipër — nga leximi i parë i dokumenteve deri te dorëzimi i vendimit përfundimtar.",
+    "essay": {
+      "p1": "Besojmë se e drejta është një mjet për të mbrojtur dinjitetin e njerëzve, jo një mekanizëm abstrakt që prodhon vendime. Kjo bindje përcakton gjithçka që bëjmë: mënyrën si e dëgjojmë klientin në takimin e parë, kujdesin me të cilin shkruajmë çdo akt, maturinë me të cilën e këshillojmë.",
+      "p2": "Në Maqedoninë e Veriut, puna juridike shpeshherë ka një ritëm të caktuar institucional — procedura që zhvillohen me hapat e tyre, afatet që duhet të respektohen, dokumentet që duhet të lëvizin nga njëra sportel në tjetrën. Njohja e thellë e këtij ritmi është një pjesë e rëndësishme e punës sonë dhe një mënyrë konkrete me të cilën i kursejmë klientit kohë dhe nervozizëm.",
+      "p3": "Shërbejmë në shqip, në maqedonisht, dhe në anglisht, dhe trajtojmë çdo bisedë si konfidenciale — qoftë kjo me telefon, me email ose në zyrë."
+    },
+    "pullQuote": "E drejta është një mjet për të mbrojtur dinjitetin e njerëzve.",
+    "principles": {
+      "title": "Si punojmë",
+      "items": [
+        {
+          "label": "Diskrecion",
+          "body": "Çdo informacion që ndani me zyrën mbrohet nga sekreti profesional. Kjo nuk është formalitet — është themeli i marrëdhënies."
+        },
+        {
+          "label": "Vëmendje individuale",
+          "body": "Rasti juaj nuk kalon në duart e disa bashkëpunëtorëve. E merr vetë avokati dhe e punon personalisht."
+        },
+        {
+          "label": "Transparencë",
+          "body": "Shpjegojmë qartë mundësitë, kohëzgjatjen e pritur, dhe koston. Nuk premtojmë rezultate që askush nuk mund t'i garantojë."
+        },
+        {
+          "label": "Trigjuhësi",
+          "body": "Shqip, maqedonisht, anglisht — bisedoni në gjuhën në të cilën shpreheni më saktë. Ne u përgjigjemi po ashtu."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Dëshironi të njihni avokatin?",
+      "button": "Shiko biografinë"
+    }
+  },
+  "biography": {
+    "eyebrow": "Biografia",
+    "title": "Liridon Deari",
+    "lead": "Avokat i regjistruar në Odën e Avokatëve të Republikës së Maqedonisë së Veriut. Ushtron veprimtarinë e lirë të avokatisë pranë zyrës së tij në Gostivar.",
+    "note": "Përmbledhja e mëposhtme është një kornizë profesionale. Detajet e plota — vitet, institucionet, kualifikimet — janë në pritje të një përditësimi nga vetë avokati.",
+    "timeline": [
+      {
+        "year": "Formimi",
+        "title": "Studimet juridike",
+        "body": "Studimet themelore dhe pasuniversitare në fushën e së drejtës. Formim i gjerë në të drejtën civile, penale dhe administrative, me fokus në praktikën vendore."
+      },
+      {
+        "year": "Praktika",
+        "title": "Përvoja e hershme profesionale",
+        "body": "Punë praktike në institucione dhe zyra që i dhanë formë të qartë qasjes së tij: respekt për procedurën, vëmendje ndaj detajeve, dhe këmbëngulje e qetë."
+      },
+      {
+        "year": "Sot",
+        "title": "Zyra e pavarur e avokatisë",
+        "body": "Ushtron veprimtarinë e lirë pranë zyrës së tij në bulevardin Vëllezërit Gjinoski në Gostivar. Trajton çështje civile, familjare, penale, të punës dhe administrative, personalisht dhe me diskrecion."
+      },
+      {
+        "year": "Gjuhët",
+        "title": "Shqip · maqedonisht · anglisht",
+        "body": "Komunikim profesional dhe hartim dokumentesh në të tria gjuhët e rëndësishme për punën juridike në rajon."
+      }
+    ],
+    "cta": {
+      "title": "Një bisedë e shkurtër shpesh është fillimi i zgjidhjes.",
+      "button": "Na shkruani"
+    }
+  },
+  "contact": {
+    "eyebrow": "Kontakti",
+    "title": "Na shkruani.",
+    "intro": "Një telefonatë, një email, ose një vizitë në zyrë. Përgjigjemi personalisht gjatë orëve të punës dhe brenda një dite pune ndaj çdo mesazhi.",
+    "card": {
+      "title": "Zyra e Avokatisë",
+      "name": "Avokat Liridon Deari",
+      "addressLabel": "Adresa",
+      "addressLine1": "Bul. Vëllezërit Gjinoski",
+      "addressLine2": "Nr. 75, lok. 24",
+      "addressLine3": "Gostivar, Maqedoni e Veriut",
+      "phoneLabel": "Telefoni",
+      "phone": "+389 70 314 235",
+      "emailLabel": "Email",
+      "email": "liridon_deari@hotmail.com",
+      "hoursLabel": "Oraret",
+      "hoursWeekdays": "E hënë – e premte  ·  08:30 – 16:30",
+      "hoursSaturday": "E shtunë  ·  me takim paraprak",
+      "hoursSunday": "E diel  ·  mbyllur"
+    },
+    "form": {
+      "title": "Dërgoni një mesazh",
+      "subtitle": "Plotësoni fushat më poshtë. Asnjë fushë nuk ndahet me palë të treta.",
+      "nameLabel": "Emri dhe mbiemri",
+      "emailLabel": "Email-i juaj",
+      "phoneLabel": "Telefoni (opsional)",
+      "subjectLabel": "Tema",
+      "messageLabel": "Mesazhi",
+      "consent": "Duke dërguar këtë mesazh pranoj që të dhënat e mia të përdoren vetëm për t'iu përgjigjur këtij mesazhi.",
+      "submit": "Dërgo mesazhin",
+      "sending": "Duke dërguar…",
+      "successTitle": "Mesazhi u dërgua.",
+      "successBody": "Faleminderit. Do t'ju përgjigjemi personalisht në adresën që keni dhënë, brenda një dite pune.",
+      "errorTitle": "Mesazhi nuk u dërgua.",
+      "errorBody": "Diçka nuk shkoi mirë nga ana jonë. Provoni përsëri, ose na shkruani drejtpërdrejt në liridon_deari@hotmail.com."
+    },
+    "errors": {
+      "nameRequired": "Shënoni emrin tuaj.",
+      "emailRequired": "Shënoni një email të vlefshëm.",
+      "subjectRequired": "Shënoni temën e mesazhit.",
+      "messageRequired": "Shënoni mesazhin.",
+      "messageShort": "Mesazhi duhet të ketë të paktën 10 karaktere."
+    }
+  },
+  "footer": {
+    "officeLabel": "Zyra e Avokatisë",
+    "name": "Liridon Deari",
+    "addressLine": "Bul. Vëllezërit Gjinoski, Nr. 75, lok. 24, Gostivar",
+    "colophon": "© {year} Avokat Liridon Deari. Të gjitha të drejtat e rezervuara.",
+    "sections": {
+      "navigate": "Faqet",
+      "office": "Zyra",
+      "contact": "Kontakti"
+    }
+  }
+}

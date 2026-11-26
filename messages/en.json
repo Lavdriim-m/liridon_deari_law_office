@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "siteName": "Attorney Liridon Deari",
+    "officeLabel": "Law Office",
+    "cityShort": "Gostivar"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "The Office",
+    "biography": "Biography",
+    "contact": "Contact",
+    "skipToContent": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "home": {
+    "eyebrow": "Law Office",
+    "name": "Liridon Deari",
+    "lede": "Legal representation conducted with discretion, precision, and personal attention — based in Gostivar and practising across the Republic of North Macedonia.",
+    "cta": {
+      "services": "Services",
+      "contact": "Get in touch"
+    },
+    "mark": {
+      "city": "Gostivar",
+      "estLabel": "Independent practice"
+    },
+    "philosophy": {
+      "eyebrow": "Principle",
+      "title": "A precise consultation, offered in time, spares the client years of proceedings.",
+      "body": "Our work begins by listening — carefully, without hurry, and without rehearsed answers. Only after we understand the matter in detail do we chart the shortest and most reliable route to a resolution. Sometimes that route is a well-drafted agreement; other times it is a measured court action. It is never an off-the-shelf reply."
+    },
+    "areas": {
+      "eyebrow": "Areas of practice",
+      "title": "The matters we handle",
+      "intro": "The list below sets out the principal areas. If your matter does not fit cleanly into any of them, write to us all the same — an initial conversation is free of charge and without obligation.",
+      "seeAll": "View all services"
+    },
+    "closing": {
+      "eyebrow": "A first meeting",
+      "title": "The first consultation is a conversation, not a commitment.",
+      "body": "A short call or message is enough to decide whether your matter will benefit from professional representation. We respond personally, in your language.",
+      "cta": "Write to us or call"
+    }
+  },
+  "services": {
+    "eyebrow": "Areas of practice",
+    "title": "Services",
+    "intro": "A single office, with individual attention given to each matter. Below are the principal areas in which we provide representation and advice; every matter is handled personally by the attorney, in full confidence.",
+    "cta": {
+      "title": "Your matter isn't listed here?",
+      "body": "Reach out all the same. A case often sits at the intersection of several areas, and a brief conversation is usually enough to clarify the first step.",
+      "button": "Send a message"
+    },
+    "list": [
+      {
+        "number": "I",
+        "title": "Judicial & administrative representation",
+        "body": "Representation across every level of the courts and before administrative bodies — from the filing of a claim to the enforcement of a decision. A measured approach, complete documentation, and continuous communication with the client at every step."
+      },
+      {
+        "number": "II",
+        "title": "Civil & property law",
+        "body": "Contracts, obligations, inheritance, real property, co-ownership, and boundary matters. Drafting and review of contractual instruments, prevention of disputes, and representation when they arise."
+      },
+      {
+        "number": "III",
+        "title": "Family law",
+        "body": "Divorce, child custody, maintenance, division of property, and protection from domestic violence. Discreet, respectful handling, without theatrics and with the child's interest treated as the absolute priority."
+      },
+      {
+        "number": "IV",
+        "title": "Criminal defence",
+        "body": "Defence at every stage of criminal proceedings — from the first questioning to appellate hearings. Careful preparation of documents and of a considered defence strategy."
+      },
+      {
+        "number": "V",
+        "title": "Employment law",
+        "body": "Employment relationships, dismissals, compensation, disputes with employers, and protection of workers' rights. Representation both before arbitration bodies and before the competent court."
+      },
+      {
+        "number": "VI",
+        "title": "Commercial & corporate law",
+        "body": "Company formation, drafting of statutes, commercial contracts, liquidation and insolvency, and day-to-day advice for small and medium businesses. Clear documentation and the avoidance of foreseeable risks."
+      },
+      {
+        "number": "VII",
+        "title": "Administrative & tax law",
+        "body": "Proceedings before public-administration bodies, appeals against administrative decisions, licensing matters, and tax disputes. An area where a document drafted with care saves months."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "The Office",
+    "title": "One office, one attorney, one client at a time.",
+    "intro": "We are not a large firm. We are an office in which every matter is handled personally by the attorney who takes it on — from the first reading of the documents to the delivery of the final decision.",
+    "essay": {
+      "p1": "We take the view that the law is an instrument for protecting the dignity of people, not an abstract mechanism that produces decisions. That conviction determines everything we do: the way we listen to a client in the first meeting, the care with which every document is written, the measured restraint with which advice is given.",
+      "p2": "In North Macedonia, legal work often moves at an institutional pace — procedures that unfold in their own steps, deadlines to be respected, documents to be moved from one counter to another. A close familiarity with that pace is a real part of our work, and a concrete way in which we spare the client time and frustration.",
+      "p3": "We work in Albanian, Macedonian, and English, and we treat every conversation as confidential — whether by telephone, by email, or in person at the office."
+    },
+    "pullQuote": "The law is an instrument for protecting the dignity of people.",
+    "principles": {
+      "title": "How we work",
+      "items": [
+        {
+          "label": "Discretion",
+          "body": "Every piece of information you share with the office is protected by professional privilege. This is not a formality — it is the foundation of the relationship."
+        },
+        {
+          "label": "Personal attention",
+          "body": "Your matter does not pass through the hands of several associates. The attorney takes it on himself and works it personally."
+        },
+        {
+          "label": "Transparency",
+          "body": "We explain clearly the available options, the expected timeline, and the cost. We do not promise outcomes that no one could truly guarantee."
+        },
+        {
+          "label": "Trilingual service",
+          "body": "Albanian, Macedonian, English — speak in the language in which you express yourself most precisely. We reply in kind."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Would you like to meet the attorney?",
+      "button": "Read the biography"
+    }
+  },
+  "biography": {
+    "eyebrow": "Biography",
+    "title": "Liridon Deari",
+    "lead": "An attorney registered with the Bar Association of the Republic of North Macedonia, in independent practice at his office in Gostivar.",
+    "note": "The summary below is a professional frame. The full particulars — years, institutions, qualifications — are awaiting the attorney's own update.",
+    "timeline": [
+      {
+        "year": "Education",
+        "title": "Legal studies",
+        "body": "Undergraduate and postgraduate study of law. A broad formation in civil, criminal, and administrative law, with particular attention to domestic practice."
+      },
+      {
+        "year": "Early practice",
+        "title": "Formative professional years",
+        "body": "Practical work within institutions and chambers that gave shape to a clear approach: respect for procedure, attention to detail, and a quiet persistence."
+      },
+      {
+        "year": "Today",
+        "title": "Independent law office",
+        "body": "Practising independently from an office on Braka Gjinoski Boulevard in Gostivar. Matters in civil, family, criminal, employment, and administrative law are handled personally and with discretion."
+      },
+      {
+        "year": "Languages",
+        "title": "Albanian · Macedonian · English",
+        "body": "Professional conversation and the drafting of documents in all three languages relevant to legal work in the region."
+      }
+    ],
+    "cta": {
+      "title": "A short conversation is often the beginning of a resolution.",
+      "button": "Write to us"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Write to us.",
+    "intro": "A phone call, an email, or a visit to the office. We respond personally during working hours and within one business day to every message.",
+    "card": {
+      "title": "Law Office",
+      "name": "Attorney Liridon Deari",
+      "addressLabel": "Address",
+      "addressLine1": "Braka Gjinoski Boulevard",
+      "addressLine2": "No. 75, suite 24",
+      "addressLine3": "Gostivar, North Macedonia",
+      "phoneLabel": "Telephone",
+      "phone": "+389 70 314 235",
+      "emailLabel": "Email",
+      "email": "liridon_deari@hotmail.com",
+      "hoursLabel": "Hours",
+      "hoursWeekdays": "Monday – Friday  ·  08:30 – 16:30",
+      "hoursSaturday": "Saturday  ·  by appointment",
+      "hoursSunday": "Sunday  ·  closed"
+    },
+    "form": {
+      "title": "Send a message",
+      "subtitle": "Fill the fields below. No field is shared with any third party.",
+      "nameLabel": "Full name",
+      "emailLabel": "Your email",
+      "phoneLabel": "Telephone (optional)",
+      "subjectLabel": "Subject",
+      "messageLabel": "Message",
+      "consent": "By sending this message I agree that my information will be used only to reply to this message.",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "successTitle": "Your message has been sent.",
+      "successBody": "Thank you. We will reply personally to the address you provided, within one business day.",
+      "errorTitle": "Your message could not be sent.",
+      "errorBody": "Something went wrong on our side. Please try again, or write directly to liridon_deari@hotmail.com."
+    },
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "emailRequired": "Please enter a valid email address.",
+      "subjectRequired": "Please enter a subject.",
+      "messageRequired": "Please enter a message.",
+      "messageShort": "The message should be at least 10 characters."
+    }
+  },
+  "footer": {
+    "officeLabel": "Law Office",
+    "name": "Liridon Deari",
+    "addressLine": "Braka Gjinoski Blvd., No. 75, suite 24, Gostivar",
+    "colophon": "© {year} Attorney Liridon Deari. All rights reserved.",
+    "sections": {
+      "navigate": "Pages",
+      "office": "The Office",
+      "contact": "Contact"
+    }
+  }
+}
